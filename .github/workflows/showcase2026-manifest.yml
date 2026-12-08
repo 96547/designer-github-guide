@@ -1,0 +1,35 @@
+name: Showcase 2026 manifest
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "showcase2026/projects/**"
+      - "showcase2026/images/**"
+
+permissions:
+  contents: write
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild manifest
+        run: python .github/scripts/showcase2026_manifest.py
+
+      - name: Commit manifest
+        run: |
+          git add showcase2026/manifest.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update showcase2026 manifest"
+          git push

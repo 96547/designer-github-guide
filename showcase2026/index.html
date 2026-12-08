@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 项目展示墙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="eyebrow">信息交互设计 · 2026</p>
+    <h1>项目展示墙</h1>
+    <p class="lead">这一班交上来的作品。有多张截图时，点封面可以看下一张。</p>
+  </header>
+  <main id="wall" class="wall" aria-live="polite"></main>
+  <footer class="foot">
+    <a href="https://github.com/pemiamos/designer-github-guide">设计师的 GitHub 指南</a>
+  </footer>
+  <script>
+    (function () {
+      var wall = document.getElementById("wall");
+      var imageName = /^images\/[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?-0[1-3]\.(jpg|jpeg|png|webp)$/;
+
+      function httpsUrl(value) {
+        try {
+          var url = new URL(value);
+          return url.protocol === "https:" ? url.href : "";
+        } catch (error) {
+          return "";
+        }
+      }
+
+      function showMessage(text) {
+        wall.replaceChildren();
+        var note = document.createElement("p");
+        note.className = "state";
+        note.textContent = text;
+        wall.appendChild(note);
+      }
+
+      function card(project, images) {
+        var article = document.createElement("article");
+        article.className = "card";
+        var index = 0;
+        var figure = document.createElement("figure");
+        var img = document.createElement("img");
+        img.alt = project.name;
+        var count = document.createElement("span");
+        count.className = "count";
+
+        function paint() {
+          img.src = images[index];
+          count.textContent = (index + 1) + " / " + images.length;
+        }
+
+        paint();
+        img.addEventListener("error", function () {
+          figure.classList.add("broken");
+        });
+
+        if (images.length > 1) {
+          var button = document.createElement("button");
+          button.type = "button";
+          button.className = "shot";
+          button.setAttribute("aria-label", "下一张截图");
+          button.append(img, count);
+          button.addEventListener("click", function () {
+            figure.classList.remove("broken");
+            index = (index + 1) % images.length;
+            paint();
+          });
+          figure.appendChild(button);
+        } else {
+          figure.appendChild(img);
+        }
+
+        var body = document.createElement("div");
+        body.className = "body";
+        var title = document.createElement("h2");
+        title.textContent = project.name;
+        var author = document.createElement("p");
+        author.className = "author";
+        author.textContent = typeof project.author === "string" ? project.author : "";
+        var description = document.createElement("p");
+        description.className = "desc";
+        description.textContent = typeof project.description === "string" ? project.description : "";
+        var actions = document.createElement("div");
+        actions.className = "actions";
+
+        function addLink(href, label, quiet) {
+          if (!href) return;
+          var link = document.createElement("a");
+          link.className = quiet ? "btn quiet" : "btn";
+          link.href = href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = label;
+          actions.appendChild(link);
+        }
+
+        addLink(httpsUrl(project.github), "仓库", false);
+        addLink(httpsUrl(project.demo), "在线", true);
+        body.append(title, author, description, actions);
+        article.append(figure, body);
+        return article;
+      }
+
+      function render(projects) {
+        if (!Array.isArray(projects) || projects.length === 0) {
+          showMessage("还没有项目。");
+          return;
+        }
+        var fragment = document.createDocumentFragment();
+        var count = 0;
+        projects.forEach(function (project) {
+          if (!project || typeof project.name !== "string" || !Array.isArray(project.images)) return;
+          var images = project.images.filter(function (rel) {
+            return typeof rel === "string" && imageName.test(rel);
+          });
+          if (!images.length || typeof project.author !== "string") return;
+          fragment.appendChild(card(project, images));
+          count += 1;
+        });
+        if (!count) {
+          showMessage("还没有项目。");
+          return;
+        }
+        wall.replaceChildren(fragment);
+      }
+
+      fetch("manifest.json", { cache: "no-store" })
+        .then(function (response) {
+          if (!response.ok) throw new Error(String(response.status));
+          return response.json();
+        })
+        .then(render)
+        .catch(function () {
+          showMessage("展示墙暂时没有加载出来。等一会儿再刷新。");
+        });
+    })();
+  </script>
+</body>
+</html>
