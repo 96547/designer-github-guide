@@ -1,0 +1,13 @@
+{
+  "login": "Maltodextrin27",
+  "author": "Zhou hongyu",
+  "name": "知啾",
+  "description": "看图识鸟挑战加图鉴收集，三分钟认识杭州常见的 119 种鸟类。",
+  "github": "https://github.com/Maltodextrin27/zhijiu",
+  "demo": "https://zhijiu.pages.dev/",
+  "images": [
+    "images/Maltodextrin27-01.png",
+    "images/Maltodextrin27-02.png",
+    "images/Maltodextrin27-03.png"
+  ]
+}
