@@ -44,9 +44,11 @@
     "name": "西湖食迹",
     "description": "在杭州西湖区的街道地图上探索 157 家餐馆，搜索想吃的店，查看详情并记录自己的美食足迹。",
     "github": "https://github.com/miningly/west-lake-food-map",
-    "demo": "",
+    "demo": "https://west-lake-food-map.pages.dev/",
     "images": [
-      "images/miningly-01.jpg"
+      "images/miningly-01.jpg",
+      "images/miningly-02.jpg",
+      "images/miningly-03.jpg"
     ]
   },
   {
