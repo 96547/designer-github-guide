@@ -74,6 +74,17 @@
     ]
   },
   {
+    "login": "wery-oo",
+    "author": "Wang yu",
+    "name": "GeoStudio",
+    "description": "在地图上框选地形或选取行政区，生成可编辑、可导出的三维地形与岩层剖面。",
+    "github": "https://github.com/wery-oo/Geo-texture-system",
+    "demo": "https://geostudio-dqu.pages.dev/",
+    "images": [
+      "images/wery-oo-01.jpg"
+    ]
+  },
+  {
     "login": "woaichixiangcaiOvO",
     "author": "Wang haoxuan",
     "name": "钱塘滨和花园小程序",
