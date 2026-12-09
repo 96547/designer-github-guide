@@ -1,0 +1,13 @@
+{
+  "login": "blairlily2006-glitch",
+  "author": "Tong ziwei",
+  "name": "palette",
+  "description": "解决调色难题，输入目标色，得到对应的基础色配比方案。",
+  "github": "https://github.com/blairlily2006-glitch/Palette",
+  "demo": "https://palettes.blairlily2006.workers.dev/",
+  "images": [
+    "images/blairlily2006-glitch-01.png",
+    "images/blairlily2006-glitch-02.png",
+    "images/blairlily2006-glitch-03.png"
+  ]
+}
