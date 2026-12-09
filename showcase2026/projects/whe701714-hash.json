@@ -1,0 +1,12 @@
+{
+  "login": "whe701714-hash",
+  "author": "Chen gaoziyue",
+  "name": "Icon Studio",
+  "description": "上传一组 SVG 参考图标，按同套风格生成新的线性或双色图标，并预览不同尺寸和背景下的效果。",
+  "github": "https://github.com/whe701714-hash/Icon-Studio",
+  "demo": "",
+  "images": [
+    "images/whe701714-hash-01.jpg",
+    "images/whe701714-hash-02.jpg"
+  ]
+}
