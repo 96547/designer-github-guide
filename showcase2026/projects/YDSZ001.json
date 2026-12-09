@@ -1,0 +1,13 @@
+{
+  "login": "YDSZ001",
+  "author": "Zhou ying",
+  "name": "今天去哪里",
+  "description": "一款按空闲时间推荐活动的小程序网页原型，选好时长就能抽签决定今天去哪儿，不合心意还可以重抽。",
+  "github": "https://github.com/YDSZ001/think",
+  "demo": "https://ydsz001.github.io/think/",
+  "images": [
+    "images/YDSZ001-01.jpg",
+    "images/YDSZ001-02.jpg",
+    "images/YDSZ001-03.jpg"
+  ]
+}
