@@ -1,0 +1,13 @@
+{
+  "login": "lxy060807",
+  "author": "Liang xiaoyu",
+  "name": "西湖光景",
+  "description": "用三维西湖地图结合天气和位置，发现附近适合拍照的打卡点并规划到达路线。",
+  "github": "https://github.com/lxy060807/portfolio",
+  "demo": "https://lxy060807.github.io/portfolio/westlake-3d/checkin.html?nearby=1&v=origin-search",
+  "images": [
+    "images/lxy060807-01.jpg",
+    "images/lxy060807-02.jpg",
+    "images/lxy060807-03.png"
+  ]
+}
