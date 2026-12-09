@@ -1,0 +1,13 @@
+{
+  "login": "ABE9-mix",
+  "author": "Jiang keyu",
+  "name": "Juke",
+  "description": "尝试一种自由的背景音乐体验：为居家、餐厅、酒吧生成随氛围变化的爵士乐，可融入环境系统，也可即时互动演奏。",
+  "github": "https://github.com/ABE9-mix/jazzamb-v3",
+  "demo": "",
+  "images": [
+    "images/ABE9-mix-01.jpg",
+    "images/ABE9-mix-02.jpg",
+    "images/ABE9-mix-03.jpg"
+  ]
+}
