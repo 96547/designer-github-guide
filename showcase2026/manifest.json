@@ -63,6 +63,17 @@
     ]
   },
   {
+    "login": "wangyizhe518",
+    "author": "Wang yizhe",
+    "name": "CinePalette-Lab",
+    "description": "《同色银幕·电影色卡实验室》在浏览器本地从照片提取五种主色，按色彩相似度展示匹配的电影海报及其色卡。",
+    "github": "https://github.com/wangyizhe518/CinePalette-Lab",
+    "demo": "https://wangyizhe518.github.io/CinePalette-Lab/",
+    "images": [
+      "images/wangyizhe518-01.png"
+    ]
+  },
+  {
     "login": "woaichixiangcaiOvO",
     "author": "Wang haoxuan",
     "name": "钱塘滨和花园小程序",
