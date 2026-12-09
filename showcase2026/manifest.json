@@ -24,6 +24,19 @@
     ]
   },
   {
+    "login": "woaichixiangcaiOvO",
+    "author": "Wang haoxuan",
+    "name": "钱塘滨和花园小程序",
+    "description": "居民可以在微信里报修、查看社区通知和发起邻里互助，物业和维修人员也能在同一小程序里跟进处理进度。",
+    "github": "https://github.com/woaichixiangcaiOvO/binhe-garden-miniprogram",
+    "demo": "",
+    "images": [
+      "images/woaichixiangcaiOvO-01.jpg",
+      "images/woaichixiangcaiOvO-02.jpg",
+      "images/woaichixiangcaiOvO-03.jpg"
+    ]
+  },
+  {
     "login": "zqcccc-ART",
     "author": "Zhu qincun",
     "name": "doll 的手账",
