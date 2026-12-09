@@ -11,5 +11,16 @@
       "images/Maltodextrin27-02.png",
       "images/Maltodextrin27-03.png"
     ]
+  },
+  {
+    "login": "miningly",
+    "author": "Deng kangjie",
+    "name": "西湖食迹",
+    "description": "在杭州西湖区的街道地图上探索 157 家餐馆，搜索想吃的店，查看详情并记录自己的美食足迹。",
+    "github": "https://github.com/miningly/west-lake-food-map",
+    "demo": "",
+    "images": [
+      "images/miningly-01.jpg"
+    ]
   }
 ]
