@@ -1,0 +1,12 @@
+{
+  "login": "zyb051024-ai",
+  "author": "Zheng yibin",
+  "name": "先摆为敬",
+  "description": "按实测尺寸试摆桌面和床边物件，提前看清放不放得下，再生成改造清单。",
+  "github": "https://github.com/zyb051024-ai/xian-bai-wei-jing",
+  "demo": "https://xian-bai-wei-jing.netlify.app/",
+  "images": [
+    "images/zyb051024-ai-01.jpg",
+    "images/zyb051024-ai-02.jpg"
+  ]
+}
